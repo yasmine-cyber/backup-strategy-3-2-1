@@ -1,0 +1,9 @@
+[Unit]
+Description=Hourly PostgreSQL and ZFS Backup
+
+[Timer]
+OnCalendar=hourly
+Persistent=true
+
+[Install]
+WantedBy=timers.target

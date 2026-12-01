@@ -1,0 +1,38 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+crash.*.log
+
+# AWS credentials
+.aws/
+credentials
+config
+
+# Secrets
+.env
+*.env
+*.pem
+*.key
+*.secret
+*-password
+*-password.txt
+
+# Restic
+.restic-password
+restic-password
+restic-repo/
+
+# PostgreSQL backups
+*.sql
+*.dump
+*.backup
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/

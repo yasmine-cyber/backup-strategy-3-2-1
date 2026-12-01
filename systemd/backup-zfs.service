@@ -1,0 +1,6 @@
+[Unit]
+Description=PostgreSQL and ZFS Backup
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/backup_zfs.sh
